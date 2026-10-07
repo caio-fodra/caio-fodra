@@ -12,8 +12,7 @@ Software Developer based in Curitiba, Brazil. Currently working as a Backend & A
 ## Tech Stack
 
 **Languages:** Python, Java, JavaScript/TypeScript (Node.js)  
-**AI & ML:** LLMs, RAG, CrewAI, TensorFlow/Keras, scikit-learn, XGBoost, Pandas, NumPy  
-**Deep Learning:** CNN, LSTM, Transfer Learning, Computer Vision, NLP  
+**AI & ML:** LLMs, RAG, Computer Vision, NLP, TensorFlow/Keras, scikit-learn, XGBoost, Pandas, NumPy    
 **Web:** REST APIs, FastAPI, Spring Boot, microservices  
 **Databases:** PostgreSQL, MongoDB, SQL  
 **Cloud & DevOps:** AWS, Docker, Linux  
