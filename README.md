@@ -2,8 +2,6 @@
 
 Backend & AI developer in Curitiba, Brazil, working at Go On Associated. I build Python and TypeScript services and LLM applications: agents, RAG and document processing.
 
-At work, I built a multi-agent PDF reader that is now in production with ~90% accuracy.
-
 ## Projects
 
 * **[Osiris](https://github.com/caio-fodra/Osiris)**: a Telegram bot I made to track my own expenses, with budgets, installments and a monthly dashboard. Cloudflare Workers + D1.
